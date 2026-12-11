@@ -1,0 +1,18 @@
+{
+  "name": "meeting-room-booking-assistant",
+  "version": "1.0.0",
+  "description": "Cohere-powered Meeting Room Booking Assistant using MCP over stdio",
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/generate-seed-data.js",
+    "start": "node src/server.js",
+    "test:prompts": "node scripts/run-tests.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "cohere-ai": "^7.17.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}

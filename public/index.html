@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoomSync AI — Meeting Room Booking Assistant</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">MCP + Cohere</div>
+        <h1>RoomSync AI</h1>
+        <p class="subtitle">System Date: <strong id="today-label">—</strong></p>
+      </div>
+
+      <div class="panel">
+        <h2>Meeting Rooms</h2>
+        <div id="rooms-list" class="card-list"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Current Bookings</h2>
+        <div id="bookings-list" class="card-list"></div>
+      </div>
+    </aside>
+
+    <main class="chat-workspace">
+      <header class="chat-header">
+        <div>
+          <h2>Plain-English Room Assistant</h2>
+          <p>Mon–Fri • 09:00–19:00 • 30-min steps • Max 3 hrs • Up to 30 days ahead</p>
+        </div>
+        <button id="clear-btn" class="btn-secondary">New Chat</button>
+      </header>
+
+      <div class="quick-prompts">
+        <span class="prompt-label">Test Prompts:</span>
+        <button class="chip" data-prompt="Which rooms can hold 6 people with video call?">
+          1. 6 people + video call
+        </button>
+        <button class="chip" data-prompt="I'm E101. Book Everest on 11 Jan 2027, 10:00–11:00, design review, 3 people.">
+          2. Book Everest (Valid)
+        </button>
+        <button class="chip" data-prompt="I'm E103. Book Nilgiri on 11 Jan 2027, 10:30–11:30, for 6 people.">
+          3. Book Nilgiri (Busy Conflict)
+        </button>
+        <button class="chip" data-prompt="I'm E102. Book Everest on 11 Jan 2027, 3–4 PM, for 8 people.">
+          4. Book Everest (Over Capacity)
+        </button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages">
+        <div class="message assistant">
+          <div class="bubble">
+            Hello! I can check room availability, book meeting rooms, or cancel existing bookings. Include your <strong>Employee ID</strong>, <strong>date</strong>, <strong>time</strong>, and <strong>attendee count</strong> when booking.
+          </div>
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-input-bar">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="e.g., I'm E101. Book Everest on 11 Jan 2027, 10:00–11:00, design review, 3 people."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="send-btn" class="btn-primary">Send</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

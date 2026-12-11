@@ -1,0 +1,76 @@
+{
+  "rooms": [
+    {
+      "name": "Everest",
+      "capacity": 4,
+      "floor": 3,
+      "equipment": ["projector", "whiteboard", "video_call"]
+    },
+    {
+      "name": "Nilgiri",
+      "capacity": 6,
+      "floor": 2,
+      "equipment": ["tv_screen", "video_call", "whiteboard"]
+    },
+    {
+      "name": "Kanchenjunga",
+      "capacity": 10,
+      "floor": 4,
+      "equipment": ["video_call", "projector", "tv_screen", "whiteboard", "conference_phone"]
+    },
+    {
+      "name": "Sahyadri",
+      "capacity": 8,
+      "floor": 2,
+      "equipment": ["video_call", "tv_screen", "conference_phone"]
+    },
+    {
+      "name": "Aravalli",
+      "capacity": 2,
+      "floor": 1,
+      "equipment": ["whiteboard"]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1001",
+      "roomName": "Nilgiri",
+      "employeeId": "E104",
+      "title": "Sprint Planning",
+      "date": "2027-01-11",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "attendees": 5
+    },
+    {
+      "id": "BK-1002",
+      "roomName": "Sahyadri",
+      "employeeId": "E105",
+      "title": "Client Sync",
+      "date": "2027-01-11",
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "attendees": 6
+    },
+    {
+      "id": "BK-1003",
+      "roomName": "Kanchenjunga",
+      "employeeId": "E106",
+      "title": "Architecture Review",
+      "date": "2027-01-11",
+      "startTime": "14:00",
+      "endTime": "15:00",
+      "attendees": 8
+    },
+    {
+      "id": "BK-1004",
+      "roomName": "Aravalli",
+      "employeeId": "E107",
+      "title": "1:1 Catchup",
+      "date": "2027-01-11",
+      "startTime": "11:30",
+      "endTime": "12:00",
+      "attendees": 2
+    }
+  ]
+}
